@@ -1,0 +1,13 @@
+# Fatos do Dia — https://fatosdodia.com.br
+#
+# O SITE é para ser indexado: é um veículo jornalístico e quer ser achado.
+# A API não é — os endpoints em /api/ existem para alimentar esta página,
+# não para virar resultado de busca. Rastreá-los gasta banco por nada e
+# expõe listagem em JSON num lugar onde o leitor não tem o que fazer com
+# ela. A regra vale para todo robô que respeita este arquivo; não é
+# controle de acesso, e nada aqui substitui o que a aplicação já filtra
+# no SQL (ver CLAUDE.md, "conteúdo de fonte pauta NUNCA sai da API").
+
+User-agent: *
+Allow: /
+Disallow: /api/

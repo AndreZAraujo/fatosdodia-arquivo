@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fatos do Dia">
+  <!-- Monograma FD nas cores da marca declaradas no index.html:
+       --brand #0B3B57 (fundo) e --paper #FBFAF7 (letra), com o filete em
+       --gold #8A6D1F. Sem gradiente e sem detalhe fino de propósito: o
+       favicon é lido a 16px, e o que sobra nesse tamanho é a silhueta. -->
+  <rect width="64" height="64" rx="10" fill="#0B3B57"/>
+  <rect x="8" y="47" width="48" height="3" fill="#8A6D1F"/>
+  <text x="32" y="40" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif" font-weight="700"
+        font-size="30" letter-spacing="-1" fill="#FBFAF7">FD</text>
+</svg>
